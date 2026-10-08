@@ -1,0 +1,26 @@
+body {
+    background-color: #2D5C3B;
+    color: #472928;
+    font-family: Instrument Serif;
+    font-size: 12pt;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: Oswald;
+    font-size: 30pt;
+}
+
+p, li {
+    font-size: 18pt;
+}
+
+header, #hero {
+    text-align: center;
+}
+
+#hero {
+    background-color: #26332A;
+    border: 3px solid #269C4A;
+    color: white;
+    border-radius: 20px;
+}
