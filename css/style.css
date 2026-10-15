@@ -18,9 +18,25 @@ header, #hero {
     text-align: center;
 }
 
-#hero {
+#hero, article {
     background-color: #26332A;
     border: 3px solid #269C4A;
     color: white;
     border-radius: 20px;
 }
+
+#gallery img {
+    border: #269C4A 3px solid;
+}
+
+#gallery figure {
+    text-align: center;
+    color: white;
+}
+
+#gallery img:hover {
+    border: #269C4A 3px solid;
+    transform: scale(1.1);
+    transition: transform 0.5s ease;
+}
+
