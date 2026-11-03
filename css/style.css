@@ -56,6 +56,8 @@ header, #hero {
   float: left;
   padding-right: 8px;
   font-weight: bold;
+  border: #269C4A 6px dashed;
+  border-width: 5px;
 }
 
 #article p {
