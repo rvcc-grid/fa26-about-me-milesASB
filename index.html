@@ -88,6 +88,40 @@
             <p>A quick rundown of a webpage I created</p>
 
         </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <input type="hidden" name="access_key" value="e62428b4-a6aa-4e4d-9e67-c3a6c063b0a9">
+                <input type="hidden" name="subject" value="New message from my About Me page">
+                <input type="hidden" name="redirect" value="https://github.com/rvcc-grid/fa26-about-me-milesASB.git/thanks.html">
+                <fieldset>
+                    <legend>Contact Form</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Subject:</label>
+                    <input type="tel" id="phone" name="phone" optional>
+                    <select name="phone type" id="phone type" optional>
+                        <option value="">Select a subject</option>
+                        <option value="General Inquiry">General Inquiry</option>
+                        <option value="Feedback">Feedback</option>
+                        <option value="Support">Support</option>
+                    </select>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required></textarea>
+
+                    <button type="radio"><ul>followup, no followup</ul></button>
+
+                    <button type="submit">Submit</button>
+                </fieldset>
+                method="post" action="https://api.web3forms.com/submit"
+            </form>
+        </section>
     </main>
 </body>
 </html>
