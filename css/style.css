@@ -18,7 +18,7 @@ header, #hero {
     text-align: center;
 }
 
-#hero, article {
+#hero, #lit article {
     background-color: #26332A;
     border: 3px solid #269C4A;
     color: white;
@@ -50,7 +50,7 @@ header, #hero {
     margin-bottom:00;
 }
 
-#article p:first-of-type:first-letter {
+#lit p:first-of-type:first-letter {
   font-size: 4rem;
   line-height: 0.85;
   float: left;
@@ -61,11 +61,11 @@ header, #hero {
   padding-bottom: 5px;
 }
 
-#article p {
+#lit p {
     clear:both;
 }
 
-#article div {
+#lit div {
     max-width: 100%;
     columns: 30rem;
 }
@@ -266,7 +266,7 @@ iframe {
         justify-content: center;
         align-items: center;
     }
-    #article div {
+    #lit div {
         max-width: 100%;
         columns: 40rem;
     }
