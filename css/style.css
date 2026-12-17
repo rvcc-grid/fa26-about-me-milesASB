@@ -2,11 +2,6 @@
     box-sizing: border-box;
 }
 
-html {
-    color-scheme: dark;
-    scroll-padding-top: 1.5rem;
-}
-
 body {
     background: #26332A;
     color: #FFFFFF;
@@ -24,33 +19,20 @@ a:hover {
     color: #FFFFFF;
 }
 
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
+a:focus-visible, button:focus-visible, input:focus-visible,textarea:focus-visible {
     outline: 3px solid #269C4A;
     outline-offset: 4px;
 }
 
-h1,
-h2,
-h3,
-.logo,
-.navbar-links,
-.button-link {
+h1, h2, h3, .logo, .navbar-links, .button-link {
     font-family: "Oswald", "Arial Narrow", sans-serif;
 }
 
-h1,
-h2,
-h3,
-p {
+h1, h2, h3, p {
     margin-top: 0;
 }
 
-h1,
-h2,
-h3 {
+h1, h2, h3 {
     line-height: 1.15;
 }
 
@@ -80,22 +62,6 @@ figure {
     margin: 0;
 }
 
-.skip-link {
-    position: absolute;
-    z-index: 5;
-    top: 0.5rem;
-    left: 0.5rem;
-    padding: 0.5rem 0.8rem;
-    transform: translateY(-160%);
-    border-radius: 0.35rem;
-    background: #2D5C3B;
-    color: #FFFFFF;
-}
-
-.skip-link:focus {
-    transform: translateY(0);
-}
-
 .content-width {
     width: min(70rem, calc(100% - 2rem));
     margin-inline: auto;
@@ -117,8 +83,7 @@ figure {
     text-align: center;
 }
 
-.hero::before,
-.hero::after {
+.hero::before, .hero::after {
     position: absolute;
     z-index: -1;
     content: "";
@@ -315,8 +280,7 @@ figure {
     transition: transform 220ms ease, border-color 220ms ease;
 }
 
-.effect-demo-link:hover img,
-.effect-demo-link:focus-visible img {
+.effect-demo-link:hover img, .effect-demo-link:focus-visible img {
     transform: scale(1.025);
     border-color: #269C4A;
 }
@@ -375,8 +339,7 @@ figure {
     border-radius: 0.6rem;
 }
 
-.contact-fields legend,
-.followup legend {
+.contact-fields legend, .followup legend {
     padding-inline: 0.4rem;
     font-family: "Oswald", "Arial Narrow", sans-serif;
 }
@@ -387,16 +350,11 @@ figure {
     min-width: 0;
 }
 
-.form-field--wide,
-.followup,
-.h-captcha,
-.contact-fields > button {
+.form-field--wide, .followup, .h-captcha, .contact-fields > button {
     grid-column: 1 / -1;
 }
 
-.contact-form input:not([type="radio"]):not([type="hidden"]),
-.contact-form textarea,
-.contact-form select {
+.contact-form input:not([type="radio"]):not([type="hidden"]), .contact-form textarea, .contact-form select {
     width: 100%;
     padding: 0.7rem;
     border: 2px solid #269C4AA6;
@@ -406,8 +364,7 @@ figure {
     font: inherit;
 }
 
-.contact-form textarea,
-.contact-form select {
+.contact-form textarea, .contact-form select {
     resize: vertical;
 }
 
