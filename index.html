@@ -2,159 +2,185 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me</title>
+    <title>Miles Bonner | About Me</title>
+    <link rel="icon" type="image/svg+xml" href="img/miles-monogram.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="/css/style.css">
-    <link rel="stylesheet" href="/css/nav.css">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/nav.css">
 </head>
-<link rel="icon" href="img/insignia.svg" type="image/x-icon">
 <body>
-    <header>
-        <nav class="navbar">
-            <div class="logo">
-                <img src="img/insignia.svg" alt="My logo">
-                <h1>About Me</h1>
-            </div>
-            <div class="navbar-links">
-                <ul>
-                    <li><a class="nav-links" href="#bio">Bio</a></li>
-                    <li><a class="nav-links" href="#gallery">Gallery</a></li>
-                    <li><a class="nav-links" href="#lit">Blog</a></li>
-                    <li><a class="nav-links" href="#contact">Contact Me</a></li>
-                </ul>
-            </div>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="navbar">
+        <a class="logo" href="#home" aria-label="Miles Bonner home">
+            <img src="img/miles-monogram.svg" alt="">
+            <span>Miles Bonner</span>
+        </a>
+        <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu" aria-controls="primary-navigation">
+        <label class="menu-button" for="menu-toggle">
+            <span>Menu</span>
+            <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </label>
+        <nav class="navbar-links" id="primary-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="#bio">About</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#article">Article</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </nav>
     </header>
-    <main>
-        <section id="hero">
-            <img src="img/avataaars.svg" alt="avataaars">
-            <div>
-                <h2>Miles Bonner</h2>
-                <p>Somerville, NJ</p>
+
+    <main id="main-content">
+        <section class="hero content-width" id="home" aria-labelledby="intro-title">
+            <img class="portrait" src="img/avatar.jpg" alt="Portrait of a long-haired musician holding an electric guitar">
+            <div class="hero-copy">
+                <h1 id="intro-title">Hi, I’m Miles.</h1>
+                <p class="hero-location">Somerville, New Jersey</p>
+                <p>I’m learning to build for the web, with a future goal of becoming a software engineer. This site is a snapshot of the things I enjoy and the skills I’m growing along the way.</p>
             </div>
         </section>
 
-        <section id="bio">
-            <h2>I want to be...</h2>
-            <ul>
-                <li>A software engineer</li>
-                <li>A positive influence on the environment</li>
-                <li>Not poor</li>
-            </ul>
-        </section>
+        <div class="content-width">
+            <section class="content-card" id="bio" aria-labelledby="bio-title">
+                <h2 id="bio-title">About me</h2>
+                <p>I’m Miles Bonner, a student from Somerville, New Jersey, working toward my goal of becoming a software engineer. I’m interested in how thoughtful design and well-written code can turn an idea into something useful. Building this site has given me a place to practice those skills and share more of who I am.</p>
+                <p>I also care about having a positive influence on the environment. That goal reminds me to think beyond the immediate result of a project and consider the choices and impact behind it. I’m still learning, but I want to keep building my knowledge, take on new challenges, and use what I learn in ways that make a difference.</p>
+                <p>My path is a work in progress. For now, I’m focusing on learning the foundations of web development, reflecting on what works, and improving each part of the site. I hope the finished page gives visitors a clear introduction to me while showing the effort and curiosity I bring to learning.</p>
+            </section>
 
-        <section id="hobbies">
-            <h2>My Hobbies</h2>
-            <ul>
-                <li>Playing video games</li>
-                <li>Playing guitar</li>
-                <li>Fencing</li>
-                <li>Listening to music</li>
-                <li>Martial arts</li>
-            </ul>
-        </section>
+            <section class="content-card" id="hobbies" aria-labelledby="hobbies-title">
+                <h2 id="hobbies-title">Things I enjoy</h2>
+                <p>My hobbies give me a mix of ways to focus, be creative, and recharge. I enjoy playing video games, where I can get absorbed in a world, follow a challenge, and appreciate the details that make an experience memorable. Listening to music is another favorite; it is an easy way to set a mood, take a break, or find inspiration for whatever I’m doing.</p>
+                <p>I also play guitar. Music becomes a hands-on activity when I’m working with an instrument: I can listen closely, practice, and enjoy making something rather than just consuming it. The guitar is one of the interests I’ve chosen to feature in my photo gallery because it is a personal part of my life.</p>
+                <p>Fencing and martial arts bring movement and discipline into the mix. I fenced sabre for four years, and that experience is something I’m proud of. Both activities appeal to me because they combine physical practice with attention and control. Together, these interests reflect different sides of me: music and games let me explore creativity, while fencing and martial arts give me active challenges. They help make my time outside of school varied and enjoyable.</p>
+                <ul class="interest-list">
+                    <li>Video games</li>
+                    <li>Guitar and music</li>
+                    <li>Sabre fencing</li>
+                    <li>Martial arts</li>
+                    <li>Environmental activism</li>
+                </ul>
+            </section>
 
-        <section id="gallery">
-            <h2>My Photo Gallery</h2>
-            <hr>
-            <figure>
-                <img src="img/guitar-640w.jpg" alt="My Guitar">
-                <figcaption>
-                    <p> My electric guitar! </p>
-                </figcaption>
-            </figure>
-            <figure>
-                <img src="img/sabre-640w.jpg" alt="Fencing">
-                <figcaption>
-                    <p> I fenced sabre for 4 years! </p>
-                </figcaption>
-            </figure>
-            <figure>
-                <img src="img/lotus-640w.jpg" alt="Lotus Flower">
-                <figcaption>
-                    <p> Lotuses are my favourite flower! </p>
-                </figcaption>
-            </figure>
-        </section>
+            <section class="content-card" id="gallery" aria-labelledby="gallery-title">
+                <h2 id="gallery-title">Photo gallery</h2>
+                
+                <div class="gallery-grid">
+                    <figure class="gallery-item">
+                        <img src="img/guitar-640w.jpg" alt="Electric guitar" loading="lazy">
+                        <figcaption>My electric guitar</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="img/sabre-640w.jpg" alt="Sabre used for fencing" loading="lazy">
+                        <figcaption>I fenced sabre for four years</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="img/lotus-640w.jpg" alt="Lotus flower" loading="lazy">
+                        <figcaption>Lotuses are my favorite flower</figcaption>
+                    </figure>
+                </div>
+            </section>
 
-        <section id="lit">
-            <article>
-            <h2>Alice's Adventures in Wonderland</h2>
-                <div> <p>The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down, so suddenly that Alice had not a moment to think about stopping herself before she found herself falling down a very deep well. Either the well was very deep, or she fell very slowly, for she had plenty of time as she went down to look about her and to wonder what was going to happen next.</p>
+            <section class="content-card article-section" id="article" aria-labelledby="article-title">
+                <article>
+                    <h2 id="article-title">A closer look at CSS image hover effects</h2>
+                    <p class="article-lede">A small interaction can make a photo gallery feel more inviting. With a few CSS properties, an image can respond to a pointer, then ease back into place instead of changing abruptly.</p>
 
-<p>Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, 'and what is the use of a book,' thought Alice 'without pictures or conversation?'</p>
+                    <h3>What is an image hover effect?</h3>
+                    <p>A hover effect is a visual change applied when your mouse moves over an element. In CSS, the <code>:hover</code> pseudo-class uses that state. It can change a border, brighten a color, reveal a caption, or scale an image slightly. The effect is useful when it gives visitors feedback: a gallery image might lift a little to show that it is interactive, while a navigation link might change color(usually blue) to show that you can interact with it.</p>
+                    <p>Hover is only one possible state, not a complete interaction design. Touchscreens do not have a persistent pointer hover in the same way a laptop does, and browsers may handle a tap-triggered hover differently. A gallery should therefore remain understandable before any interaction. Captions should be visible, images should have useful alternative text, and important information should never be available only after a hover.</p>
 
-<p>Alice opened the door and found that it led into a small passage, not much larger than a rat-hole: she knelt down and looked along the passage into the loveliest garden you ever saw. How she longed to get out of that dark hall, and wander about among those beds of bright flowers and those cool fountains, but she could not even get her head through the doorway.</p>
-            </div>
-            </article>
-        </section>
+                    <figure class="effect-demo">
+                        <a class="effect-demo-link" href="#gallery">
+                            <img src="img/lotus-640w.jpg" alt="Lotus flower example; focus or hover to see a gentle lift" loading="lazy">
+                            <span>Hover or keyboard-focus this photo to see the effect.</span>
+                        </a>
+                        <figcaption>Example: the lotus image lifts slightly and it gets a border!</figcaption>
+                    </figure>
 
-        <section id="video">
+                    <h3>How the effect is built</h3>
+                    <p>The starting state belongs on the image itself. In this gallery, the image has rounded corners, a clear border, and a short transition. The <code>transition</code> property describes how selected CSS values move between states. Without it, a changed border or scale can appear instantly. A short duration and an easing curve make the motion feel more natural without asking visitors to wait.</p>
+                    <p>When the gallery item is hovered, the image uses <code>transform: scale(1.035)</code> to grow just a little. The transform changes how the image is drawn without changing its place in the document’s layout. A border-color change reinforces the same state. The surrounding figure clips overflow, so the scaled image stays within its rounded frame rather than covering nearby content. Keeping the scale restrained matters: a large zoom can obscure the picture, collide with adjacent items, or make the page feel jumpy.</p>
+                    <pre><code>.gallery-item img {
+  transition: transform 220ms ease, border-color 220ms ease;
+}
 
-            <h2>Some of my work:</h2>
+.gallery-item:hover img,
+.gallery-item:focus-within img {
+  transform: scale(1.035);
+  border-color: #269C4A;
+}</code></pre>
+                </article>
+            </section>
 
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/vLHcHWDvgfQ?si=4y4ScWAEmTF7Xl8k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <section class="content-card work-section" id="work" aria-labelledby="work-title">
+                <h2 id="work-title">Some of my work</h2>
+                <div class="video-frame">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/eRaED8XEwVQ?si=njXbkfsvuKZ_Lkuk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <p class="section-intro">A quick rundown of a webpage I created.</p>
+                <p class="section-intro">If the player is unavailable, <a href="https://www.youtube.com/watch?v=eRaED8XEwVQ">watch the walkthrough on YouTube</a>.</p>
+            </section>
 
-            <p>A quick rundown of a webpage I created</p>
-
-        </section>
-
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <form method="post" action="https://api.web3forms.com/submit">
-                <input type="hidden" name="access_key" value="e62428b4-a6aa-4e4d-9e67-c3a6c063b0a9">
-                <input type="hidden" name="subject" value="New message from my About Me page">
-                <input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-milesASB/thanks.html">
-                <fieldset>
-                    <legend>Contact Form</legend>
-                    <div class="form-field">
-                        <label for="name">Name:</label>
-                        <input type="text" id="name" name="name" autocomplete="name" required>
-                    </div>
-                    <div class="form-field">
-                        <label for="email">Email:</label>
-                        <input type="email" id="email" name="email" autocomplete="email" required>
-                    </div>
-                    <div class="form-field">
-                        <label for="phone">Phone (optional):</label>
-                        <input type="tel" id="phone" name="phone" autocomplete="tel">
-                    </div>
-                    <div class="form-field">
-                        <label for="phone-type">Phone type (optional):</label>
-                        <select name="phone_type" id="phone-type">
-                            <option value="">Select a phone type</option>
-                            <option value="Mobile">Mobile</option>
-                            <option value="Home">Home</option>
-                            <option value="Work">Work</option>
-                            <option value="Other">Other</option>
-                        </select>
-                    </div>
-                    <div class="form-field form-field--wide">
-                        <label for="message">Message:</label>
-                        <textarea id="message" name="message" rows="6" required></textarea>
-                    </div>
-                    <fieldset class="followup">
-                        <legend>Would you like a follow-up?</legend>
-                        <ul>
-                            <li>
-                                <label><input type="radio" name="followup" value="yes"> Yes</label>
-                            </li>
-                            <li>
-                                <label><input type="radio" name="followup" value="no"> No</label>
-                            </li>
-                        </ul>
+            <section class="content-card contact-section" id="contact" aria-labelledby="contact-title">
+                <h2 id="contact-title">Contact me</h2>
+                <p class="section-intro">Have a question or some feedback? Send me a message.</p>
+                <form class="contact-form" method="post" action="https://api.web3forms.com/submit">
+                    <input type="hidden" name="access_key" value="e62428b4-a6aa-4e4d-9e67-c3a6c063b0a9">
+                    <input type="hidden" name="subject" value="New message from my About Me page">
+                    <input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-milesASB/thanks.html">
+                    <fieldset class="contact-fields">
+                        <legend>Contact Form</legend>
+                        <div class="form-field">
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="phone">Phone (optional):</label>
+                            <input type="tel" id="phone" name="phone" autocomplete="tel">
+                        </div>
+                        <div class="form-field">
+                            <label for="phone-type">Phone type (optional):</label>
+                            <select name="phone_type" id="phone-type">
+                                <option value="">Select a phone type</option>
+                                <option value="Mobile">Mobile</option>
+                                <option value="Home">Home</option>
+                                <option value="Work">Work</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-field form-field--wide">
+                            <label for="message">Message:</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        <fieldset class="followup">
+                            <legend>Would you like a follow-up?</legend>
+                            <ul>
+                                <li>
+                                    <label><input type="radio" name="followup" value="yes"> Yes</label>
+                                </li>
+                                <li>
+                                    <label><input type="radio" name="followup" value="no"> No</label>
+                                </li>
+                            </ul>
+                        </fieldset>
+                        <button type="submit">Submit</button>
                     </fieldset>
-                    <div data-class="h-captcha" data-captcha="true"></div>
-                    <button type="submit">Submit</button>
-                </fieldset>
-            </form>
-        </section>
+                </form>
+            </section>
+        </div>
     </main>
-    <script src="https://web3forms.com/client/script.js" async defer></script>
 
+    <footer class="site-footer">
+        <p>Designed and built by Miles Bonner.</p>
+        <a href="https://github.com/MilesASB/fa26-about-me-milesASB">View this project on GitHub</a>
+    </footer>
 </body>
-</html>
+</html

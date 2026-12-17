@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">Miles Bonner MB monogram</title>
+  <rect width="96" height="96" rx="22" fill="#26332A"/>
+  <path d="M17 70V27h10l10 17 10-17h10v43H46V48l-9 14-9-14v22z" fill="#FFFFFF"/>
+  <path d="M62 27h13c11 0 17 5 17 14 0 5-2 8-6 10 5 2 8 6 8 12 0 10-7 16-19 16H62zm12 17h2c3 0 5-1 5-4s-2-4-5-4h-2zm0 23h3c4 0 6-1 6-5s-2-5-6-5h-3z" fill="#269C4A"/>
+</svg>
